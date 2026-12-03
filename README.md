@@ -46,5 +46,6 @@ npm run dev
 
 The application will be available at the local URL provided by Vite.
 
+
 ## Live Demo
-hobbytrack-puzctjzio-ann-7e31.vercel.app
+[Click here to visit HobbyTrack](https://hobbytrack-mu.vercel.app/)
