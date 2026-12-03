@@ -1,8 +1,8 @@
-#HobbyTrack — Track Your Passion. Celebrate Your Progress.
+# HobbyTrack — Track Your Passion. Celebrate Your Progress.
 
 A full-stack personal hobby management platform that helps users manage their hobbies and track their progress.
 
-##Technologies Used
+## Technologies Used
 
 Frontend: React, Vite, React Router, Axios
 
@@ -14,21 +14,21 @@ Authentication: JWT, Bcrypt
 
 Deployment: Vercel, Render
 
-##Project Structure
+## Project Structure
 
 frontend/ — React application
 
 backend/ — Node.js and Express server
 
-##Prerequisites
+## Prerequisites
 
 Node.js (v18 or later)
 
 MongoDB (local installation or MongoDB Atlas)
 
-##Setup & Running
+## Setup & Running
 
-###1. Backend
+### 1. Backend
 
 cd backend
 npm install
@@ -36,7 +36,7 @@ npm run dev
 
 Configure your backend/.env file with the required environment variables.
 
-###2. Frontend
+### 2. Frontend
 
 Open another terminal:
 
