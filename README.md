@@ -1,35 +1,50 @@
-# HobbyTrack — Track Your Passion. Celebrate Your Progress.
+#HobbyTrack — Track Your Passion. Celebrate Your Progress.
 
-A modern, full-stack personal hobby management platform built with React, Tailwind CSS, Recharts, Node.js, Express, MongoDB, JWT, and Cloudinary.
+A full-stack personal hobby management platform that helps users manage their hobbies and track their progress.
 
-## Project Structure
+##Technologies Used
 
-- `frontend/` — React + Vite + Tailwind CSS + React Router + Axios + Lucide React + Recharts
-- `backend/` — Node.js + Express + Mongoose + JWT + Bcrypt + Multer + Cloudinary
+Frontend: React, Vite, React Router, Axios
 
-## Prerequisites
+Backend: Node.js, Express.js, Mongoose
 
-- Node.js (v18+ LTS)
-- MongoDB running locally on `mongodb://127.0.0.1:27017/hobbytrack` (or a MongoDB Atlas URI)
-- Optional: Cloudinary account credentials for cloud image uploads (falls back cleanly to `backend/uploads/` locally when unconfigured)
+Database: MongoDB
 
-## Setup & Running
+Authentication: JWT, Bcrypt
 
-### 1. Backend
+Deployment: Vercel, Render
 
-```bash
+##Project Structure
+
+frontend/ — React application
+
+backend/ — Node.js and Express server
+
+##Prerequisites
+
+Node.js (v18 or later)
+
+MongoDB (local installation or MongoDB Atlas)
+
+##Setup & Running
+
+###1. Backend
+
 cd backend
 npm install
-# Configure backend/.env (already pre-populated for local dev)
 npm run dev
-```
 
-### 2. Frontend
+Configure your backend/.env file with the required environment variables.
 
-```bash
+###2. Frontend
+
+Open another terminal:
+
 cd frontend
 npm install
 npm run dev
-```
 
+The application will be available at the local URL provided by Vite.
 
+##Live Demo
+hobbytrack-puzctjzio-ann-7e31.vercel.app
