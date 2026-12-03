@@ -33,7 +33,7 @@ MongoDB (local installation or MongoDB Atlas)
 cd backend
 npm install
 npm run dev
-
+ 
 Configure your backend/.env file with the required environment variables.
 
 ### 2. Frontend
